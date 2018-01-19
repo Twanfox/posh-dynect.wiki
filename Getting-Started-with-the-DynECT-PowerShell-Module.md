@@ -14,3 +14,14 @@ Collect records from a node
     ----                                     ---------- -------         ---
     www.example.com                          A          192.168.0.20    600
 
+Add an IPv4 Address Record to a zone
+
+    Add-DynECTResourceRecord -Zone example.com -FQDN www.example.com -A -Address 192.168.0.20
+    
+    FQDN                                     RecordType Address         TTL
+    ----                                     ---------- -------         ---
+    www.example.com                          A          192.168.0.20    3600
+
+Publish the changes to the zone
+
+    Publish-DynECTZone -Zone example.com
