@@ -4,7 +4,7 @@ Import the module and connect to the customer account using user credentials for
 
     Import-Module Kittyfox.DynECT
     $Password = ConvertTo-SecureString -AsPlainText -Force 'Password'
-    Connect-DynECTSession -CustomerName DynECTCustomer -UserName UpdaterUser -Password $Password
+    Connect-DynECTSession -CustomerName CustomerName -UserName APIUser -Password $Password
 
 Collect records from a node
 
