@@ -25,3 +25,7 @@ Add an IPv4 Address Record to a zone
 Publish the changes to the zone
 
     Publish-DynECTZone -Zone example.com
+
+Disconnect from the DynECT Session
+
+    Disconnect-DynECTSession
