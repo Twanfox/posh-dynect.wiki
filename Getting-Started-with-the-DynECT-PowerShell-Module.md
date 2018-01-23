@@ -8,7 +8,7 @@ Import the module and connect to the customer account using user credentials for
 
 Collect records from a node
 
-    Get-DynECTResourceRecord -Zone example.com -FQDN www.example.com -RRType A
+    Get-DynECTResourceRecord -Zone example.com -Name www -RecordType A
     
     FQDN                                     RecordType Address         TTL
     ----                                     ---------- -------         ---
@@ -16,7 +16,7 @@ Collect records from a node
 
 Add an IPv4 Address Record to a zone
 
-    Add-DynECTResourceRecord -Zone example.com -FQDN www.example.com -A -Address 192.168.0.20
+    Add-DynECTResourceRecord -Zone example.com -Name www -A -Address 192.168.0.20
     
     FQDN                                     RecordType Address         TTL
     ----                                     ---------- -------         ---
